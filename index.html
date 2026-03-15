@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amrit Srivastava | Digital Portfolio</title>
+    <meta name="description" content="Digital portfolio of Amrit Srivastava, B-Tech Chemical Engineering student at PDEU.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script> <!-- Placeholder for icons, will use simpler SVG/Font system if kit doesn't load wait I will just use modern unicons or similar, let's stick to simple svgs or boxicons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+    <div class="background-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#home" class="logo">AS.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#achievements">More</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section reveal">
+            <div class="hero-content">
+                <p class="greeting">Hi, I'm</p>
+                <h1 class="name">Amrit Srivastava</h1>
+                <h2 class="role">Chemical Engineering Student</h2>
+                <p class="summary">Aspiring Engineer @ Pandit Deendayal Energy University passionate about process design, sustainability, and creative problem-solving.</p>
+                
+                <div class="cta-group">
+                    <a href="#projects" class="btn primary-btn">View My Work</a>
+                    <a href="mailto:amritsri3108@gmail.com" class="btn secondary-btn">Contact Me</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="mailto:amritsri3108@gmail.com" aria-label="Email"><i class='bx bxl-gmail'></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin-square'></i></a>
+                    <a href="#" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+                </div>
+            </div>
+            <!-- Optional Hero Graphic/Image could go here, replaced with CSS shapes for now -->
+            <div class="hero-graphic">
+                <div class="glass-card element-1">
+                    <i class='bx bxs-flask'></i>
+                    <span>Simulation</span>
+                </div>
+                <div class="glass-card element-2">
+                    <i class='bx bx-line-chart'></i>
+                    <span>Analysis</span>
+                </div>
+                <div class="glass-card element-3">
+                    <i class='bx bx-brain'></i>
+                    <span>Innovation</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & About -->
+        <section id="about" class="section reveal">
+            <h2 class="section-title">Education & Background</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <span class="date">Present</span>
+                        <h3>B.Tech - Chemical Engineering</h3>
+                        <h4>Pandit Deendayal Energy University, Gujarat</h4>
+                        <p class="highlight">Current CGPA: 7.84</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <span class="date">2023</span>
+                        <h3>High School (CBSE)</h3>
+                        <h4>Green Valley High School, Vadodara</h4>
+                        <p class="highlight">Percentage: 69.7%</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <span class="date">2021</span>
+                        <h3>Secondary School (CBSE)</h3>
+                        <h4>Global Discovery School, Vadodara</h4>
+                        <p class="highlight">Percentage: 78%</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience SECTION -->
+        <section id="experience" class="section reveal">
+            <h2 class="section-title">Experience & Internships</h2>
+            <div class="grid-container">
+                <div class="card glass-panel">
+                    <div class="card-header">
+                        <div>
+                            <h3>Social Internship</h3>
+                            <h4>SNEH FOUNDATION</h4>
+                        </div>
+                        <span class="badge">June 2024 - July 2024</span>
+                    </div>
+                    <p class="location"><i class='bx bx-map'></i> Vadodara, Gujarat</p>
+                    <ul class="bullet-list">
+                        <li>Taught and mentored underprivileged children in basic academics.</li>
+                        <li>Managed records, budgeting, and coordination of a 12-member team.</li>
+                        <li>Contributed to planning and execution of social outreach programs.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects SECTION -->
+        <section id="projects" class="section reveal">
+            <h2 class="section-title">Personal Projects</h2>
+            <div class="grid-container">
+                <div class="card glass-panel project-card">
+                    <div class="card-header">
+                        <h3>Heat Exchanger Design</h3>
+                        <span class="badge">November 2025</span>
+                    </div>
+                    <p class="tech-stack"><strong>Tools:</strong> DWSIM</p>
+                    <ul class="bullet-list">
+                        <li>Used the Heat Exchanger Unit Operation in DWSIM to model a TEMA-type exchanger.</li>
+                        <li>Defined hot and cold fluid streams and selected appropriate component properties.</li>
+                        <li>Simulated a counter-current shell-and-tube heat exchanger using DWSIM to determine heat duty, outlet temperatures, and required surface area for efficient heat transfer.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills SECTION -->
+        <section id="skills" class="section reveal">
+            <h2 class="section-title">Technical Skills & Interests</h2>
+            <div class="skills-container">
+                <div class="skill-category glass-panel">
+                    <h3>Tools & Software</h3>
+                    <div class="skill-tags">
+                        <span class="tag">DWSIM</span>
+                        <span class="tag">Aspen Plus</span>
+                        <span class="tag">Canva</span>
+                        <span class="tag">MS Word</span>
+                        <span class="tag">MS Excel</span>
+                        <span class="tag">MS PowerPoint</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-panel">
+                    <h3>Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Creativity & Innovation</span>
+                        <span class="tag">Team Management</span>
+                        <span class="tag">Leadership & Initiative</span>
+                        <span class="tag">Problem-Solving</span>
+                    </div>
+                </div>
+                <div class="skill-category glass-panel">
+                    <h3>Areas of Interest</h3>
+                    <div class="skill-tags alt-tags">
+                        <span class="tag">Process equipment and design</span>
+                        <span class="tag">Oil & Gas Production Engineering</span>
+                        <span class="tag">Energy Systems and Sustainability</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Extracurriculars -->
+        <section id="achievements" class="section reveal">
+            <h2 class="section-title">Achievements & More</h2>
+            <div class="grid-2-col">
+                <div class="glass-panel info-box">
+                    <h3><i class='bx bx-medal'></i> Achievements</h3>
+                    <ul class="bullet-list">
+                        <li>Participated in Ideathon hackathon and chemfuge as a part of Chem O Clave (2026).</li>
+                        <li>Secured first prize in school debate competition.</li>
+                        <li>Represented the football and handball team in school at state level.</li>
+                    </ul>
+                </div>
+                <div class="glass-panel info-box">
+                    <h3><i class='bx bx-certification'></i> Certificates</h3>
+                    <ul class="bullet-list">
+                        <li><strong>NCC B certificate</strong> (2026)</li>
+                        <li><strong>NPTEL</strong> - Understanding Incubation and Entrepreneurship, Elite + Gold Certification (2025)</li>
+                    </ul>
+                </div>
+                <div class="glass-panel info-box full-col">
+                    <h3><i class='bx bx-shield-quarter'></i> Positions of Responsibility</h3>
+                    <div class="por-item">
+                        <h4>Cadet</h4>
+                        <p>National Cadet Corps</p>
+                        <span class="date-sm">Since August 2024</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Amrit Srivastava. Designed with precision.</p>
+            <p>Roll No: 23BCHO49 | <a href="mailto:23bcho49@spt.pdpu.ac.in">23bcho49@spt.pdpu.ac.in</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
